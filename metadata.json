@@ -1,0 +1,6 @@
+{
+  "name": "FC Tarmat — Daily Football Matchday",
+  "description": "Daily football matchday attendance poll, 24/7 Dream Team builder, and automatic balanced team generator for a 15-player friend squad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
